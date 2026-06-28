@@ -1,0 +1,16 @@
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# El front llama a /api/chat -> se redirige a la function serverless
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+
+[dev]
+  publish = "site"
+  port = 8888

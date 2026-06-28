@@ -1,0 +1,9 @@
+{
+  "name": "estudio-micro-parasito",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio de estudio de Microbiologia y Parasitologia (2 parciales) con IA via Groq",
+  "engines": {
+    "node": ">=18"
+  }
+}

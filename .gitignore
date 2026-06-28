@@ -1,0 +1,28 @@
+# Secretos (NUNCA commitear)
+.env
+.env.*
+!.env.example
+
+# Dependencias / build
+node_modules/
+.netlify/
+
+# Fuentes originales (privadas) e intermedios del pipeline
+*.pdf
+*.docx
+pipeline/batches/
+pipeline/out1/
+pipeline/out2/
+pipeline/summaries/
+pipeline/raw_questions.json
+pipeline/unique_questions.json
+pipeline/manifest.json
+parciales/
+
+# Test / herramientas
+.playwright-mcp/
+pipeline/sum_in/
+
+# OS
+Thumbs.db
+.DS_Store
